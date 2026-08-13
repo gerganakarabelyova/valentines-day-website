@@ -2,7 +2,7 @@
 
 A fun, interactive Valentine's Day website with a twist on robot verification!
 
-## How It Works
+## How It Works 
 
 1. **Robot Question**: User is asked "Are you a robot?"
    - Clicking "Yes" shows a playful alert
